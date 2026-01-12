@@ -43,6 +43,11 @@ class DetectorAppsPreset  : BasePreset(NAME) {
         "chunqiu.safe.detector",
         "chunqiu.safe",
         "wu.Rookie.Detector",
+        "com.fkjc.zcro",
+        "io.ngankbakaa.lineage.detector",
+        "at.austriao.fake_gps_detector_app",
+        "at.persie0.root_detection_app",
+        "wu.keyChain.test",
 
         // EnvChecksDemo (thanks @gavdoc38)
         "com.dexprotector.detector.envchecks",
